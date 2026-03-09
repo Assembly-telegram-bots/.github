@@ -32,21 +32,6 @@ The codebase is organized around two distinct runtime paradigms:
 
 ---
 
-## Repositories
-
-### Telegram Bots
-
-| Repository | Description | Runtime |
-|---|---|---|
-| [GAP\_AIpromt-telegram-bots](https://github.com/Assembly-telegram-bots/GAP_AIpromt-telegram-bots) | Lightweight Telegram bots powered by Google Apps Script and Gemini AI — daily content broadcasting, workgroup notifications, and scheduled automation | Apps Script |
-| [GAP\_Facotrio-Update-bot](https://github.com/Assembly-telegram-bots/GAP_Facotrio-Update-bot) | Factorio release tracker with Telegram notifications, Apps Script implementation | Apps Script |
-| [actions\_Facotrio-Update-bot](https://github.com/Assembly-telegram-bots/actions_Facotrio-Update-bot) | Python equivalent of the Factorio update tracker, GitHub Actions powered | Python |
-| [actions\_Factorio-Blueprint2-bot](https://github.com/Assembly-telegram-bots/actions_Factorio-Blueprint2-bot) | Blueprint processing and distribution bot for Factorio communities | Python |
-| [actions\_bot-catcher](https://github.com/Assembly-telegram-bots/actions_bot-catcher) | Event capture and processing pipeline for Telegram bot interactions | Python |
-| [GAP\_checkAppAdsContent](https://github.com/Assembly-telegram-bots/GAP_checkAppAdsContent) | Automated verification of ads.txt and sellers.json compliance across app inventories | Apps Script |
-
----
-
 ### AI-Powered GitHub Actions
 
 Automated GitHub Actions that use large language models to perform code review, security auditing, and issue generation directly from commits and pull requests. Each variant targets a different LLM provider, allowing teams to integrate with their existing AI infrastructure.
