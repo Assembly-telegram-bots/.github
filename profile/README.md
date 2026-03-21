@@ -1,12 +1,13 @@
 <div align="center">
   
-![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=sine&width=1200&height=200&amplitude=50&frequency=2&layers=3&color_top=000000&color_bottom=1b8adb&opacity=1&flip=true&gradient=false&mirror=true&animate=true&speed=6&text=ASSEMBLY+TELEGRAM+BOTS&text_bottom=Digital+Automation+Infrastructure+for+the+Telegram+Ecosystem&text_color=ffffff&text_bottom_color=cfcfcf&text_size=80&text_bottom_size=31&text_style=bold&text_stroke_color=0d1117&text_stroke_width=10&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=80&text_align=middle)
+![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=sine&width=1200&height=200&amplitude=50&frequency=2&layers=3&color_top=000000&color_bottom=1b8adb&opacity=1&flip=true&gradient=false&mirror=true&animate=true&speed=6&text=ASSEMBLY+HUB&text_bottom=Bots,+Scripts,+and+Digital+Automation+Infrastructure&text_color=ffffff&text_bottom_color=cfcfcf&text_size=80&text_bottom_size=31&text_style=bold&text_stroke_color=0d1117&text_stroke_width=10&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=80&text_align=middle)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram_Bot_API-2AABEE?style=flat-square&logo=telegram&logoColor=white)
+![Automation](https://img.shields.io/badge/Automation-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2AABEE,100:229ED9&height=2&section=header" width="100%"/>
 
@@ -16,19 +17,19 @@
 
 ## Overview
 
-**Assembly Telegram Bots** is a focused engineering organization building automated solutions for the Telegram platform. Our work spans serverless bot infrastructure, AI-powered code analysis pipelines, and GitHub Actions workflows — all designed around practical utility and minimal operational overhead.
+**Assembly Hub: Bots & Automation** is a focused engineering organization building open-source automated solutions and developer utilities. Our work spans serverless bot infrastructure, AI-powered code analysis pipelines, system scripts, and GitHub Actions workflows — all designed around practical utility, time-saving, and minimal operational overhead.
 
-The organization maintains two primary product lines: production-ready Telegram bots built on both Python and Google Apps Script runtimes, and a suite of LLM-integrated GitHub Actions for automated code review and issue generation.
+The organization maintains a diverse portfolio of tools: production-ready bots (for Telegram and beyond) built on Python and Google Apps Script, versatile utilities for everyday tasks, and a suite of LLM-integrated GitHub Actions for automated code review and issue generation.
 
 ---
 
 ## Architecture
 
-The codebase is organized around two distinct runtime paradigms:
+The codebase is organized around two distinct runtime paradigms to handle different automation needs:
 
-**`actions_*` repositories** — Python-based bots deployed and triggered via GitHub Actions. Suited for scheduled tasks, event-driven automation, and workloads requiring full Python library access.
+**`actions_*` repositories** — Python-based bots and automation scripts deployed and triggered via GitHub Actions. Suited for scheduled tasks, event-driven automation, data parsing, and workloads requiring full Python library access.
 
-**`GAP_*` repositories** — Google Apps Script bots. Truly serverless, zero-infrastructure deployments ideal for lightweight automation, scheduled broadcasts, and Google Workspace integration.
+**`GAP_*` repositories** — Google Apps Script utilities and bots. Truly serverless, zero-infrastructure deployments ideal for lightweight automation, scheduled broadcasts, and seamless Google Workspace integration.
 
 ---
 
@@ -38,9 +39,9 @@ Automated GitHub Actions that use large language models to perform code review, 
 
 | Repository | Model | License |
 |---|---|---|
-| [Issues-github-actions-GPT-4o](https://github.com/Assembly-telegram-bots/Issues-github-actions-GPT-4o) | OpenAI GPT-4o | AGPL-3.0 |
-| [Issues-github-actions-gemeniAI](https://github.com/Assembly-telegram-bots/Issues-github-actions-gemeniAI) | Google Gemini | AGPL-3.0 |
-| [Issues-github-actions-Llama](https://github.com/Assembly-telegram-bots/Issues-github-actions-Llama) | Meta Llama | AGPL-3.0 |
+| [Issues-github-actions-GPT-4o](https://github.com/Assembly-Bots/Issues-github-actions-GPT-4o) | OpenAI GPT-4o | AGPL-3.0 |
+| [Issues-github-actions-gemeniAI](https://github.com/Assembly-Bots/Issues-github-actions-gemeniAI) | Google Gemini | AGPL-3.0 |
+| [Issues-github-actions-Llama](https://github.com/Assembly-Bots/Issues-github-actions-Llama) | Meta Llama | AGPL-3.0 |
 
 All three share the same interface: on push or pull request, the action analyzes the diff, generates a structured review, and opens a GitHub Issue with findings — security flags, code quality notes, and improvement suggestions included.
 
@@ -48,18 +49,18 @@ All three share the same interface: on push or pull request, the action analyzes
 
 ## Getting Started
 
-### Python Bots (`actions_*`)
+### Python Bots & Scripts (`actions_*`)
 
 ```bash
-git clone https://github.com/Assembly-telegram-bots/<repo>.git
+git clone [https://github.com/Assembly-Bots/](https://github.com/Assembly-Bots/)<repo>.git
 cd <repo>
 
 pip install -r requirements.txt
 
 cp .env.example .env
-# Set TELEGRAM_BOT_TOKEN and any required API keys
+# Set any required API keys and tokens in the .env file
 
-python bot.py
+python main.py
 ```
 
 ### Google Apps Script Bots (`GAP_*`)
