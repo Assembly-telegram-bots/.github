@@ -100,6 +100,6 @@ Please follow the existing code style and include relevant documentation updates
 
 ![Wave divider](https://readme-svg-wave-divider-generator.vercel.app/wave?type=sine&width=1200&height=70&amplitude=20&frequency=2&layers=3&color_top=000000&color_bottom=1b8adb&opacity=1&flip=false&gradient=false&mirror=true&animate=true&speed=6&text=&text_bottom=&text_color=ffffff&text_bottom_color=ff7070&text_size=102&text_bottom_size=31&text_style=bold&text_stroke_color=0d1117&text_stroke_width=10&text_scale_x=100&text_scale_y=100&text_x=50&text_y=45&text_gap=50&text_align=middle)
 <br/>
-[![Follow](https://img.shields.io/github/followers/Assembly-telegram-bots?label=Follow%20Organization&style=flat-square)](https://github.com/Assembly-telegram-bots)
+[![Follow](https://img.shields.io/github/followers/assembly-automation-hub?label=Follow%20Organization&style=flat-square)](https://github.com/assembly-automation-hub)
 
 </div>
